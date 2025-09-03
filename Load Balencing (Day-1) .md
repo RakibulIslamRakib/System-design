@@ -3,6 +3,9 @@
 
 When your system grows, a single server can’t handle all traffic. A load balancer distributes incoming requests across multiple servers so no single machine is overwhelmed.
 
+<img width="1045" height="592" alt="image" src="https://github.com/user-attachments/assets/5643f565-2fe1-4c75-8973-65bddaef7073" />
+
+
 Types of Load Balancing:
 
 Round Robin – Each request goes to the next server in order.
